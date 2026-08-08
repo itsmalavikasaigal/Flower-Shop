@@ -162,3 +162,14 @@ body {
     cursor: pointer;
     white-space: nowrap;
 }
+.footer {
+    background: #4a3f35;
+    color: #e5d9c9;
+    display: flex;
+    justify-content: center;
+    padding: 32px;
+}
+.footer p {
+    margin: 0;
+    font-size: 14px;
+}
