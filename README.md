@@ -4,7 +4,7 @@ A landing page for a fictional flower shop, built as a project to practice CSS F
 
 ## Live Demo
 
-[View live site](#) <!-- replace # with your GitHub Pages link once deployed -->
+[View live site](https://itsmalavikasaigal.github.io/Flower-Shop/) <!-- replace # with your GitHub Pages link once deployed -->
 
 ## Preview
 
