@@ -123,3 +123,42 @@ body {
     font-style: normal;
     color: #3b3a36;
 }
+.cta {
+    display: flex;
+    justify-content: center;
+    padding: 64px 48px;
+    background: #fdf6ec;
+}
+.cta-box {
+    background: #d98e73;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 1000px;
+    padding: 32px 48px;
+    border-radius: 12px;
+    color: #fdf6ec;
+    gap: 24px;
+}
+.cta-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0 0 8px 0;
+}
+.cta-text p:last-child {
+    margin: 0;
+    font-size: 16px;
+}
+.cta-button {
+    background: transparent;
+    color: #fdf6ec;
+    border: 2px solid #fdf6ec;
+    border-radius: 8px;
+    padding: 12px 32px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    white-space: nowrap;
+}
